@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Faisal Nadeem 👋
 
-<!--
-**dev-avenger/dev-avenger** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer specializing in **Laravel, Vue.js, Node.js, and ASP.NET Core** — building SaaS platforms and RAG/LLM integrations. 6+ years of experience, 50+ projects delivered.
 
-Here are some ideas to get you started:
+- 🔭 Currently building SaaS products and AI/LLM-powered integrations for clients
+- 🌱 Focused on: multi-tenant SaaS architecture, RAG pipelines, and enterprise SSO
+- 📍 Based in Lahore, Pakistan
+- 💼 Available for freelance and contract work — see my portfolio and services at **[faisalnadeem.net](https://faisalnadeem.net)**
+- ✍️ I write about backend engineering, .NET, and Node.js on [Dev.to](https://dev.to/faisal_nadeem_752520c3e03) and [Hashnode](https://faisalnadeem.hashnode.dev)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+
+**Backend:** Node.js · ASP.NET Core · PHP / Laravel · Express
+**Frontend:** Vue.js · React · JavaScript / TypeScript
+**Databases:** PostgreSQL · MySQL · MongoDB
+**Other:** REST APIs · SAML/OIDC SSO · RAG & LLM integrations · Docker
+
+### Let's connect
+
+- 🌐 Portfolio & services: [faisalnadeem.net](https://faisalnadeem.net)
+- ✍️ Blog: [Dev.to](https://dev.to/faisal_nadeem_752520c3e03) · [Hashnode](https://faisalnadeem.hashnode.dev)
