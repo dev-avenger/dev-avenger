@@ -19,3 +19,12 @@ Full-stack developer specializing in **Laravel, Vue.js, Node.js, and ASP.NET Cor
 
 - 🌐 Portfolio & services: [faisalnadeem.net](https://faisalnadeem.net)
 - ✍️ Blog: [Dev.to](https://dev.to/faisal_nadeem_752520c3e03) · [Hashnode](https://faisalnadeem.hashnode.dev)
+
+## Featured case studies & articles
+
+- [Multi-tenant Laravel database strategy](https://faisalnadeem.net/multi-tenant-laravel-database-strategy/)
+- [Laravel Sanctum vs Passport: API auth](https://faisalnadeem.net/laravel-sanctum-vs-passport-api-auth/)
+- [Bull Queue vs BullMQ](https://faisalnadeem.net/bull-queue-vs-bullmq/)
+- [RAG chunking strategy](https://faisalnadeem.net/rag-chunking-strategy/)
+
+Hire me: [Laravel & AI integration services](https://faisalnadeem.net) · [about.me](https://about.me/faisal.nadeem)
